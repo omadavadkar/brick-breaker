@@ -1,0 +1,3 @@
+Easy:10
+Medium:10
+Hard:0
